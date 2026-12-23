@@ -6,11 +6,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f4ee">
   <meta name="description" content="Call for Papers — SPELLL 2027 Workshop on Speech, Language and Knowledge Intelligence for Law and Finance in Low-Resource Languages.">
+
   <title>SPELLL 2027 — Law, Finance &amp; Language Intelligence</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
 
   <style>
@@ -21,10 +23,10 @@
     }
 
     .brand-lockup {
-      flex: 0 1 390px;
+      flex: 0 1 410px;
       min-width: 0;
-      max-width: 390px;
-      gap: 3px;
+      max-width: 410px;
+      gap: 4px;
     }
 
     .wordmark {
@@ -32,21 +34,21 @@
     }
 
     .wordmark img {
-      width: 72px;
-      height: 72px;
-      max-width: 72px;
-      flex-basis: 72px;
+      width: 80px;
+      height: 80px;
+      max-width: 80px;
+      flex-basis: 80px;
     }
 
     .wordmark-year {
-      font-size: 20px;
+      font-size: 23px;
       font-weight: 600;
       color: var(--green);
     }
 
     .conference-name {
-      max-width: 390px;
-      font-size: 11px;
+      max-width: 410px;
+      font-size: 12.5px;
       font-weight: 600;
       line-height: 1.45;
       letter-spacing: .015em;
@@ -59,10 +61,10 @@
     }
 
     html {
-      scroll-padding-top: 145px;
+      scroll-padding-top: 155px;
     }
 
-    /* Hero illustration */
+    /* Hero section */
     .hero {
       position: relative;
       overflow: hidden;
@@ -73,6 +75,13 @@
       position: relative;
       z-index: 2;
       max-width: 900px;
+    }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-style: normal;
+      font-weight: 600;
+      color: var(--ink);
     }
 
     .hero-art {
@@ -94,9 +103,11 @@
       opacity: .85;
       filter: saturate(.65);
       mix-blend-mode: multiply;
+
       -webkit-mask-image: linear-gradient(
         to right, transparent 0%, #000 20%, #000 100%
       );
+
       mask-image: linear-gradient(
         to right, transparent 0%, #000 20%, #000 100%
       );
@@ -109,6 +120,73 @@
 
     .hero-index {
       z-index: 3;
+    }
+
+    /* Hero buttons and brochure */
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .brochure-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      border: 1px solid var(--green);
+      background: transparent;
+      color: var(--green);
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background .2s ease, color .2s ease;
+    }
+
+    .brochure-button:hover {
+      background: var(--green);
+      color: var(--white);
+    }
+
+    .brochure-button svg {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+    }
+
+    /* About the workshop */
+    .intro-content {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+      align-items: start;
+      gap: 58px;
+    }
+
+    .intro-visual {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      min-width: 0;
+    }
+
+    .intro-visual h2 {
+      margin-bottom: 0;
+    }
+
+    .about-art {
+      width: 100%;
+      margin: 30px 0 0;
+      pointer-events: none;
+    }
+
+    .about-art img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+      filter: saturate(.8);
+      opacity: .92;
     }
 
     /* Topics of interest */
@@ -165,6 +243,66 @@
       text-underline-offset: 4px;
     }
 
+    /* Closing section */
+    .closing {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      min-height: 420px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 80px 0;
+    }
+
+    .closing .closing-inner {
+      position: relative;
+      z-index: 2;
+      width: 46%;
+      max-width: 650px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .closing-inner h2 {
+      font-size: clamp(34px, 4.2vw, 62px);
+    }
+
+    .closing-inner p {
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Human and robot illustrations */
+    .closing-art {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .closing-figure {
+      position: absolute;
+      bottom: -5%;
+      width: 29%;
+      max-width: 430px;
+      height: auto;
+      display: block;
+      object-fit: contain;
+      opacity: .82;
+      mix-blend-mode: screen;
+    }
+
+    .closing-human {
+      left: -1%;
+    }
+
+    .closing-robot {
+      right: -1%;
+    }
+
     /* Smaller desktops and tablets */
     @media (max-width: 1200px) {
       .site-header {
@@ -173,18 +311,22 @@
       }
 
       .brand-lockup {
-        max-width: 330px;
+        max-width: 350px;
       }
 
       .conference-name {
-        font-size: 10.5px;
+        font-size: 11.5px;
       }
 
       .wordmark img {
-        width: 64px;
-        height: 64px;
-        max-width: 64px;
-        flex-basis: 64px;
+        width: 72px;
+        height: 72px;
+        max-width: 72px;
+        flex-basis: 72px;
+      }
+
+      .wordmark-year {
+        font-size: 21px;
       }
 
       .site-nav {
@@ -203,6 +345,31 @@
       .hero-art img {
         opacity: .7;
       }
+
+      .hero-actions {
+        gap: 14px;
+      }
+
+      .intro-content {
+        gap: 36px;
+      }
+
+      .about-art {
+        margin-top: 25px;
+      }
+
+      .closing {
+        min-height: 380px;
+        padding: 65px 0;
+      }
+
+      .closing-figure {
+        width: 28%;
+      }
+
+      .closing .closing-inner {
+        width: 48%;
+      }
     }
 
     @media (max-width: 900px) {
@@ -213,7 +380,7 @@
 
       .brand-lockup {
         flex: 1;
-        max-width: 390px;
+        max-width: 410px;
       }
 
       .menu-toggle {
@@ -274,6 +441,32 @@
         max-width: 450px;
         margin: 25px 0 0 auto;
       }
+
+      .intro-content {
+        gap: 28px;
+      }
+
+      .closing {
+        min-height: 350px;
+        padding: 55px 0;
+      }
+
+      .closing .closing-inner {
+        width: 54%;
+      }
+
+      .closing-figure {
+        width: 25%;
+        opacity: .75;
+      }
+
+      .closing-human {
+        left: -2%;
+      }
+
+      .closing-robot {
+        right: -2%;
+      }
     }
 
     /* Mobile */
@@ -289,25 +482,25 @@
       }
 
       .wordmark img {
-        width: 56px;
-        height: 56px;
-        max-width: 56px;
-        flex-basis: 56px;
+        width: 62px;
+        height: 62px;
+        max-width: 62px;
+        flex-basis: 62px;
       }
 
       .wordmark-year {
-        font-size: 18px;
+        font-size: 20px;
       }
 
       .conference-name {
         max-width: 100%;
-        font-size: 11px;
+        font-size: 11.5px;
         line-height: 1.4;
         letter-spacing: 0;
       }
 
       html {
-        scroll-padding-top: 135px;
+        scroll-padding-top: 145px;
       }
 
       .hero-art {
@@ -318,6 +511,34 @@
 
       .hero-art img {
         opacity: .75;
+      }
+
+      .hero-actions {
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .brochure-button {
+        font-size: 14px;
+      }
+
+      .intro-content {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+      }
+
+      .intro-visual {
+        width: 100%;
+      }
+
+      .about-art {
+        width: 100%;
+        max-width: 380px;
+        margin: 22px auto 0;
+      }
+
+      .about-art img {
+        opacity: .9;
       }
 
       .topic {
@@ -348,6 +569,42 @@
       .organiser-contact a {
         font-size: 14px;
       }
+
+      /* Mobile closing section */
+      .closing {
+        display: flex;
+        flex-direction: column;
+        min-height: auto;
+        padding: 50px 0 0;
+      }
+
+      .closing .closing-inner {
+        width: 86%;
+        max-width: 480px;
+      }
+
+      .closing-inner h2 {
+        font-size: clamp(32px, 8vw, 46px);
+      }
+
+      .closing-art {
+        position: relative;
+        inset: auto;
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        width: 100%;
+        height: auto;
+        margin-top: 24px;
+      }
+
+      .closing-figure {
+        position: static;
+        width: 43%;
+        max-width: 220px;
+        height: auto;
+        opacity: .8;
+      }
     }
   </style>
 </head>
@@ -360,6 +617,7 @@
   <header class="site-header">
 
     <div class="brand-lockup">
+
       <a class="wordmark" href="#top" aria-label="SPELLL 2027 home">
         <img src="assets/Neural Circuit Head with SPELLL Wordmark.webp" alt="SPELLL logo">
         <span class="wordmark-year">2027</span>
@@ -368,22 +626,35 @@
       <span class="conference-name">
         6th International Conference on Speech and Language Technologies for Low-Resource Languages
       </span>
+
     </div>
 
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+    <button class="menu-toggle" type="button"
+      aria-expanded="false"
+      aria-controls="site-nav"
+      aria-label="Open navigation">
+
       <span></span>
       <span></span>
+
     </button>
 
     <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+
       <a href="#about">About</a>
       <a href="#call_for_papers">Call for Papers</a>
       <a href="#dates">Important dates</a>
       <a href="#submission">Submission</a>
       <a href="#organisers">Organisers</a>
-      <a class="nav-cta" href="https://openreview.net/group?id=SPELLL.org/2027/Workshop/SLK-LF" target="_blank" rel="noreferrer">
+
+      <a class="nav-cta"
+        href="https://openreview.net/group?id=SPELLL.org/2027/Workshop/SLK-LF"
+        target="_blank" rel="noreferrer">
+
         Submit a paper <span aria-hidden="true">↗</span>
+
       </a>
+
     </nav>
 
   </header>
@@ -397,13 +668,13 @@
 
         <p class="eyebrow">
           <span class="eyebrow-line"></span>
-           CALL FOR PAPERS 
+          CALL FOR PAPERS
           <span class="eyebrow-line"></span>
         </p>
 
         <h1>
           Speech, Language &amp;<br>
-          <em>Knowledge Intelligence</em><br>
+          Knowledge Intelligence<br>
           for Law and Finance in<br>
           Low-Resource Languages
         </h1>
@@ -413,6 +684,7 @@
         </p>
 
         <div class="hero-meta">
+
           <div>
             <span class="meta-label">When</span>
             <strong>May 31 – June 2, 2027</strong>
@@ -427,16 +699,51 @@
             <span class="meta-label">Format</span>
             <strong>Hybrid</strong>
           </div>
+
         </div>
 
         <div class="hero-actions">
-          <a class="button button-dark" href="https://openreview.net/group?id=SPELLL.org/2027/Workshop/SLK-LF" target="_blank" rel="noreferrer">
+
+          <a class="button button-dark"
+            href="https://openreview.net/group?id=SPELLL.org/2027/Workshop/SLK-LF"
+            target="_blank" rel="noreferrer">
+
             Submit a paper <span aria-hidden="true">↗</span>
+
+          </a>
+
+          <!-- WORKSHOP BROCHURE -->
+          <a class="button brochure-button"
+            href="assets/Workshop-SLK-LF-SPELLL27.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View workshop brochure PDF in a new tab">
+
+            <svg xmlns="http://www.w3.org/2000/svg"
+              width="17" height="17"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true">
+
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <path d="M14 2v6h6"/>
+              <path d="M8 13h8"/>
+              <path d="M8 17h8"/>
+
+            </svg>
+
+            View brochure <span aria-hidden="true">↗</span>
+
           </a>
 
           <a class="text-link" href="#submission">
             Submission details →
           </a>
+
         </div>
 
       </div>
@@ -460,7 +767,25 @@
 
       <div class="intro-content">
 
-        <h2>Making language technology work where it matters most.</h2>
+        <div class="intro-visual">
+
+          <h2>
+            Making language technology work where it matters most.
+          </h2>
+
+          <figure class="about-art">
+
+            <img
+              src="assets/about-illustration.png"
+              alt="Illustration connecting multilingual speech, artificial intelligence, legal knowledge and financial intelligence through an open book and neural networks."
+              loading="lazy"
+              decoding="async"
+              width="1408"
+              height="1056">
+
+          </figure>
+
+        </div>
 
         <div class="intro-text">
 
@@ -477,11 +802,12 @@
           </p>
 
         </div>
+
       </div>
 
-    </section> 
+    </section>
 
-    <!-- TOPICS OF INTEREST -->
+    <!-- CALL FOR PAPERS -->
     <section class="topics-section" id="call_for_papers">
 
       <div class="section-wrap">
@@ -495,7 +821,9 @@
         <div class="topic-list">
 
           <article class="topic">
+
             <div class="topic-body">
+
               <h3>Legal intelligence for low-resource languages</h3>
 
               <ul>
@@ -506,11 +834,15 @@
                 <li>Legal knowledge representation, evidence analysis and explainable AI.</li>
                 <li>Domain-specific legal datasets, language resources and evaluation benchmarks.</li>
               </ul>
+
             </div>
+
           </article>
 
           <article class="topic">
+
             <div class="topic-body">
+
               <h3>Financial intelligence for low-resource languages</h3>
 
               <ul>
@@ -520,11 +852,15 @@
                 <li>Low-resource language conversational financial assistants and question-answering systems.</li>
                 <li>Datasets and benchmarks for financial NLP and fraud detection in underrepresented languages.</li>
               </ul>
+
             </div>
+
           </article>
 
           <article class="topic">
+
             <div class="topic-body">
+
               <h3>Knowledge-driven and generative AI</h3>
 
               <ul>
@@ -535,7 +871,9 @@
                 <li>Hallucination detection, factuality assessment and reliability evaluation of LLMs.</li>
                 <li>Explainable, trustworthy, privacy-preserving and responsible AI for high-stakes applications.</li>
               </ul>
+
             </div>
+
           </article>
 
         </div>
@@ -550,12 +888,15 @@
       <div class="section-wrap dates-layout">
 
         <div>
-          <div class="section-kicker"> Plan ahead</div>
+
+          <div class="section-kicker">Plan ahead</div>
+
           <h2>Important <em>dates</em></h2>
 
           <p class="dates-note">
             All submission deadlines are 11:59 PM AoE (Anywhere on Earth).
           </p>
+
         </div>
 
         <div class="timeline">
@@ -597,13 +938,19 @@
       <div class="submission-grid">
 
         <div>
+
           <p>
             Workshop papers are to be submitted through OpenReview. Please select the appropriate workshop when submitting.
           </p>
 
-          <a class="button button-dark" href="https://openreview.net/group?id=SPELLL.org/2027/Workshop/SLK-LF" target="_blank" rel="noreferrer">
+          <a class="button button-dark"
+            href="https://openreview.net/group?id=SPELLL.org/2027/Workshop/SLK-LF"
+            target="_blank" rel="noreferrer">
+
             Open submission portal ↗
+
           </a>
+
         </div>
 
         <div class="guidelines">
@@ -611,10 +958,14 @@
           <h3>Author guidelines</h3>
 
           <ul>
+
             <li>
               Authors must follow the
-              <a href="https://link.springer.com/series/558/information-for-authors-and-editors" target="_blank" rel="noreferrer">
+              <a href="https://link.springer.com/series/558/information-for-authors-and-editors"
+                target="_blank" rel="noreferrer">
+
                 Springer LNCS formatting instructions ↗
+
               </a>.
             </li>
 
@@ -624,8 +975,11 @@
 
             <li>
               The LaTeX Proceedings Template is available on
-              <a href="https://www.overleaf.com/latex/templates/springer-lecture-notes-in-computer-science/kzwwpvhwnvfj#.WuA4JS5uZpi" target="_blank" rel="noreferrer">
+              <a href="https://www.overleaf.com/latex/templates/springer-lecture-notes-in-computer-science/kzwwpvhwnvfj#.WuA4JS5uZpi"
+                target="_blank" rel="noreferrer">
+
                 Overleaf ↗
+
               </a>.
             </li>
 
@@ -634,13 +988,20 @@
             <li>
               At least one author of each accepted paper must register by the early registration date indicated on the conference website and present the paper.
             </li>
+
           </ul>
 
           <p class="guideline-links">
+
             For further information refer:
-            <a href="https://spelll.org/2027/" target="_blank" rel="noreferrer">
+
+            <a href="https://spelll.org/2027/"
+              target="_blank" rel="noreferrer">
+
               SPELLL 2027 Conference Website ↗
+
             </a>
+
           </p>
 
         </div>
@@ -678,18 +1039,33 @@
           <h3>Workshop organizers</h3>
 
           <div class="person">
+
             <strong>Dr. P. Vasuki</strong>
-            <span>Associate Professor, Department of Information Technology, SSN College of Engineering</span>
+
+            <span>
+              Associate Professor, Department of Information Technology, SSN College of Engineering
+            </span>
+
           </div>
 
           <div class="person">
+
             <strong>Dr. N. Sripriya</strong>
-            <span>Associate Professor, Information Technology, Shiv Nadar University, Chennai</span>
+
+            <span>
+              Associate Professor, Information Technology, Shiv Nadar University, Chennai
+            </span>
+
           </div>
 
           <div class="organiser-contact">
+
             <h3>Contact information</h3>
-            <a href="mailto:fdp@it.ssn.edu.in">fdp@it.ssn.edu.in</a>
+
+            <a href="mailto:fdp@it.ssn.edu.in">
+              fdp@it.ssn.edu.in
+            </a>
+
           </div>
 
         </div>
@@ -699,17 +1075,67 @@
           <h3>Programme committee</h3>
 
           <ul class="committee-list">
-            <li>Dr. Bharathi Raja Chakravarthi <span>University of Galway</span></li>
-            <li>Dr. Thomas Mandl <span>University of Hildesheim</span></li>
-            <li>Dr. Thenmozhi Durairaj <span>Shiv Nadar University</span></li>
-            <li>Dr. Bharathi B. <span>Shiv Nadar University</span></li>
-            <li>Dr. Ratnavel Rajalakshmi <span>VIT</span></li>
-            <li>Mr. Prasanna Kumar Kumaresan <span>University of Galway</span></li>
-            <li>Dr. Anand Kumar M. <span>NIT Karnataka</span></li>
-            <li>Ms. Rejitha Nair <span>School of Law, Shiv Nadar University</span></li>
-            <li>Dr. M. JanakiMeena <span>VIT Chennai</span></li>
-            <li>Dr. Saranya Rajiakodi <span>Central University of Tamil Nadu</span></li>
-            <li>Dr. Subalalitha C. N. <span>SRM Institute of Science and Technology</span></li>
+
+            <li>
+              Dr. Bharathi Raja Chakravarthi
+              <span>University of Galway</span>
+            </li>
+
+            <li>
+              Dr. Thomas Mandl
+              <span>University of Hildesheim</span>
+            </li>
+
+            <li>
+              Dr. Chandrabose Aravindan
+              <span>Retd. Professor of Computing, Chennai</span>
+            </li>
+
+            <li>
+              Dr. Thenmozhi Durairaj
+              <span>Shiv Nadar University</span>
+            </li>
+
+            <li>
+              Dr. Bharathi B.
+              <span>Shiv Nadar University</span>
+            </li>
+
+            <li>
+              Dr. Ratnavel Rajalakshmi
+              <span>VIT</span>
+            </li>
+
+            <li>
+              Mr. Prasanna Kumar Kumaresan
+              <span>University of Galway</span>
+            </li>
+
+            <li>
+              Dr. Anand Kumar M.
+              <span>NIT Karnataka</span>
+            </li>
+
+            <li>
+              Ms. Rejitha Nair
+              <span>School of Law, Shiv Nadar University</span>
+            </li>
+
+            <li>
+              Dr. M. JanakiMeena
+              <span>VIT Chennai</span>
+            </li>
+
+            <li>
+              Dr. Saranya Rajiakodi
+              <span>Central University of Tamil Nadu</span>
+            </li>
+
+            <li>
+              Dr. Subalalitha C. N.
+              <span>SRM Institute of Science and Technology</span>
+            </li>
+
           </ul>
 
         </div>
@@ -718,22 +1144,53 @@
 
     </section>
 
-    <!-- CLOSING -->
+    <!-- CLOSING SECTION -->
     <section class="closing">
 
+      <!-- CENTRAL CONTENT -->
       <div class="section-wrap closing-inner">
 
         <p class="eyebrow">SPELLL 2027 · Workshop</p>
 
-        <h2>We invite your<br><em>contributions.</em></h2>
+        <h2>
+          We invite your<br>
+          <em>contributions.</em>
+        </h2>
 
         <p>
           We encourage you to circulate this Call for Papers among your research groups.
         </p>
 
-        <a class="button button-light" href="https://openreview.net/group?id=SPELLL.org/2027/Workshop/SLK-LF" target="_blank" rel="noreferrer">
+        <a class="button button-light"
+          href="https://openreview.net/group?id=SPELLL.org/2027/Workshop/SLK-LF"
+          target="_blank" rel="noreferrer">
+
           Submit through OpenReview ↗
+
         </a>
+
+      </div>
+
+      <!-- HUMAN AND ROBOT ILLUSTRATIONS -->
+      <div class="closing-art" aria-hidden="true">
+
+        <img
+          class="closing-figure closing-human"
+          src="assets/footer-human.png"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="1024"
+          height="1536">
+
+        <img
+          class="closing-figure closing-robot"
+          src="assets/footer-robot.png"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="1024"
+          height="1536">
 
       </div>
 
@@ -752,8 +1209,11 @@
       Speech, Language and Knowledge Intelligence for Law and Finance in Low-Resource Languages
     </p>
 
-    <a href="https://spelll.org/2027/" target="_blank" rel="noreferrer">
+    <a href="https://spelll.org/2027/"
+      target="_blank" rel="noreferrer">
+
       spelll.org/2027 ↗
+
     </a>
 
     <span class="copyright">© SPELLL 2027 Workshop</span>
